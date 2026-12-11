@@ -1,0 +1,16 @@
+C:\Users\User\source\repos\TaskPlanner\TaskPlanner\bin\Debug\net10.0\TaskPlanner.exe
+C:\Users\User\source\repos\TaskPlanner\TaskPlanner\bin\Debug\net10.0\TaskPlanner.deps.json
+C:\Users\User\source\repos\TaskPlanner\TaskPlanner\bin\Debug\net10.0\TaskPlanner.runtimeconfig.json
+C:\Users\User\source\repos\TaskPlanner\TaskPlanner\bin\Debug\net10.0\TaskPlanner.runtimeconfig.dev.json
+C:\Users\User\source\repos\TaskPlanner\TaskPlanner\bin\Debug\net10.0\TaskPlanner.dll
+C:\Users\User\source\repos\TaskPlanner\TaskPlanner\bin\Debug\net10.0\TaskPlanner.pdb
+C:\Users\User\source\repos\TaskPlanner\TaskPlanner\obj\Debug\net10.0\TaskPlanner.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\TaskPlanner\TaskPlanner\obj\Debug\net10.0\TaskPlanner.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\TaskPlanner\TaskPlanner\obj\Debug\net10.0\TaskPlanner.AssemblyInfo.cs
+C:\Users\User\source\repos\TaskPlanner\TaskPlanner\obj\Debug\net10.0\TaskPlanner.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\TaskPlanner\TaskPlanner\obj\Debug\net10.0\TaskPlanner.dll
+C:\Users\User\source\repos\TaskPlanner\TaskPlanner\obj\Debug\net10.0\refint\TaskPlanner.dll
+C:\Users\User\source\repos\TaskPlanner\TaskPlanner\obj\Debug\net10.0\TaskPlanner.pdb
+C:\Users\User\source\repos\TaskPlanner\TaskPlanner\obj\Debug\net10.0\TaskPlanner.genruntimeconfig.cache
+C:\Users\User\source\repos\TaskPlanner\TaskPlanner\obj\Debug\net10.0\ref\TaskPlanner.dll
+C:\Users\User\source\repos\TaskPlanner\TaskPlanner\obj\Debug\net10.0\TaskPlan.78048CD2.Up2Date
